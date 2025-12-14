@@ -56,7 +56,8 @@ header .linkedin img {
 /* Header style tamat */
 
 /* Hero section mula */
-.hero {
+.hero,
+.bio {
     width: 100%;
     min-height: 100vh;
     background-color: var(--deepNavyBlue);
@@ -65,7 +66,8 @@ header .linkedin img {
     justify-content: center;
 }
 
-.hero-row {
+.hero-row,
+.bio-row {
     width: 100%;
     max-width: 1140px;
     display: flex;
@@ -116,40 +118,95 @@ header .linkedin img {
 
 /* Hero section tamat */
 
+/* Bio section mula */
+.bio {
+    padding: 100px 0;
+    background-color: var(--deepOceanBlue);
+}
 
-/* Mobile size */
-@media screen and (max-width: 760px) {
-    .hero {
-        padding: 0 20px;
-    }
+.bio-row>div {
+    flex: 0 1 calc(50% - 20px);
+}
 
-    .hero-row {
-        gap: 30px;
-        flex-direction: column;
-    }
+.bio-row p {
+    margin-top: 1.5rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--lightAshGrey);
+}
 
-    .hero-row>div {
-        flex: 0 1 100%;
-    }
+.bio .item {
+    margin-top: 20px;
+}
 
-    .hero-row>div:last-child {
-        order: -1;
-    }
+.bio .item:first-child {
+    margin-top: 0;
+}
 
-    .hero h3 {
-        font-size: 30px;
-    }
+.bio .header {
+    margin-top: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #D3DBDF;
+}
 
-    .hero h1 {
-        font-size: 60px;
-    }
+.bio h3 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--lightAshGrey);
+}
 
-    .hero h2{
-        font-size: 40px;
-    }
+.bio .content {
+    padding: 20px;
+}
 
-    .hero .profile-pic {
-        width: 200px;
-        height: auto;
-    }
+.bio .content>div {
+    margin-top: 20px;
+}
+
+.bio .icon {
+    font-size: 10px;
+    color: var(--lightAshGrey);
+}
+
+.item p {
+    margin-top: 0;
+    font-size: 1rem;
+}
+
+.flex-display {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.flex-display>div {
+    flex: 0 1 16.66%;
+}
+
+.flex-display img {
+    width: 100%;
+}
+
+.flex-display p{
+    text-align: center;
+}
+
+.bio ul{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.bio ul li{
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--lightAshGrey);
 }
